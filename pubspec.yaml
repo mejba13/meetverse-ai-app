@@ -1,0 +1,87 @@
+name: meetverse_ai
+description: "MeetVerse AI - AI-Powered Video Conferencing"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: ^2.6.1
+  riverpod_annotation: ^2.6.1
+
+  # Navigation
+  go_router: ^14.8.1
+
+  # Networking
+  dio: ^5.7.0
+  connectivity_plus: ^6.1.2
+
+  # Data Classes
+  freezed_annotation: ^2.4.4
+  json_annotation: ^4.9.0
+
+  # Video Conferencing
+  livekit_client: ^2.3.3
+
+  # Storage
+  flutter_secure_storage: ^9.2.4
+  shared_preferences: ^2.3.5
+  hive_flutter: ^1.1.0
+
+  # Push Notifications
+  firebase_core: ^3.13.0
+  firebase_messaging: ^15.2.4
+  flutter_local_notifications: ^18.0.1
+
+  # Auth
+  local_auth: ^2.3.0
+  google_sign_in: ^6.2.2
+
+  # UI
+  google_fonts: ^6.2.1
+  flutter_animate: ^4.5.2
+  shimmer: ^3.0.0
+  cached_network_image: ^3.4.1
+  flutter_svg: ^2.0.17
+
+  # Charts
+  fl_chart: ^0.70.2
+
+  # File handling
+  file_picker: ^8.1.7
+  image_picker: ^1.1.2
+  path_provider: ^2.1.5
+
+  # Utils
+  intl: ^0.19.0
+  uuid: ^4.5.1
+  url_launcher: ^6.3.1
+  permission_handler: ^11.4.0
+  logger: ^2.5.0
+  timeago: ^3.7.0
+  collection: ^1.19.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  riverpod_generator: ^2.6.3
+  build_runner: ^2.4.14
+  freezed: ^2.5.7
+  json_serializable: ^6.9.4
+  riverpod_lint: ^2.6.3
+  custom_lint: ^0.7.3
+  mocktail: ^1.0.4
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/animations/
